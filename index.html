@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CleanerAI – Privacy policy</title><style>body{max-width:760px;margin:48px auto;padding:0 24px;background:#f7f7f2;color:#182c25;font:18px/1.65 system-ui}main{white-space:pre-wrap}nav{margin-bottom:24px}a{color:#176b52}</style><nav><a href="de.html">Deutsch</a></nav><main>Privacy Policy for CleanerAI
-As of: November 28, 2026
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ByteCleaner – Privacy policy</title><style>body{max-width:760px;margin:48px auto;padding:0 24px;background:#f7f7f2;color:#182c25;font:18px/1.65 system-ui}main{white-space:pre-wrap}nav{margin-bottom:24px}a{color:#176b52}</style><nav><a href="de.html">Deutsch</a></nav><main>Privacy Policy for ByteCleaner
+As of: December 5, 2026
 
 Controller and contact
 Alex Ovcinnikov
@@ -9,33 +9,63 @@ Ludwig-Erhard-Straße 18
 Germany
 kroxoko@gmail.com
 
+In brief
+ByteCleaner has no account, no analytics and no server of its own. Photos, videos, files, the app list and your decisions are processed on your device and are not uploaded to any cloud. To show ads, the app uses Google AdMob together with Google's User Messaging Platform (UMP) for consent. Google may process the data described under “Advertising”.
+
 Processing on your device
-CleanerAI scans photos, videos and folders you grant access to. The app reads file names, size, modification date, resolution and, for videos, the duration. For comparison, it calculates checksums and image features. This processing takes place on your device. Copies written to destinations you select are described below. Google services support advertising, consent management and the optional Play review.
+ByteCleaner scans photos, videos and folders you grant access to. The app reads file names, size, modification date, resolution and, for videos, the duration. For comparison, it calculates checksums and image features. This processing takes place on your device. Files, file names and analysis results are not sent to the developer or to Google. Copies written to destinations you select are described below. Google services are used only for advertising, consent management and the optional Play review.
 
 Purposes and selection
-The data is used to find identical or similar files, to show storage usage and to create smaller photo and video copies. You select files yourself before anything is changed. You can restrict or revoke the permissions in Android. Without access, the affected features are limited.
+The data is used to find identical or similar files, to show storage usage, to list installed apps and to create smaller photo and video copies. You select files and apps yourself before anything is changed. You can restrict or revoke the permissions in Android. Without access, the affected features are limited.
 
-For a single video copy, you can use the Android system picker without sharing your entire library. This video is only used during the current app session and is not included in deletion suggestions. If you pick a cloud video, the provider you chose may download the video for Android. Processing by that provider is governed by its privacy policy.
+For a single video copy, you can use the Android system picker or share a video or JPEG photo to ByteCleaner from another app without granting access to your entire library. This file is only used during the current app session and is not included in deletion suggestions. If you pick a cloud video, the provider you chose may download the video for Android. Processing by that provider is governed by its privacy policy.
+
+Permissions
+Photos and videos: ByteCleaner reads images and videos (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO). On Android 14 and later you can allow only selected photos and videos (READ_MEDIA_VISUAL_USER_SELECTED). On Android 12 and older the app uses the storage permission instead.
+
+Notifications (POST_NOTIFICATIONS): used for the optional reminder, the optional low-storage warning and the progress of a running scan or export.
+
+Foreground service (FOREGROUND_SERVICE, data sync and media processing, WAKE_LOCK): a storage scan keeps running in the background as a foreground service with a visible progress notification. Photo and video copies are created the same way.
+
+Usage access (PACKAGE_USAGE_STATS), optional: only if you grant it in Android settings. It lets the app show app sizes, cache sizes and when an app was last used. These values stay on your device.
+
+Uninstall requests (REQUEST_DELETE_PACKAGES): lets ByteCleaner ask Android to uninstall the apps you selected. Android shows its own confirmation for each uninstall; nothing is removed without it.
+
+Internet and network state (INTERNET, ACCESS_NETWORK_STATE): used only to load ads and the consent form.
+
+App list and uninstaller
+The app list includes user-installed apps and preinstalled system apps that have a launcher icon. ByteCleaner reads their names, package names, install and update dates and, if you grant usage access, their storage and cache sizes and last use. Missing usage data is shown as unknown. The list is processed only on your device and is not sent anywhere. For a user app, Android asks for confirmation before it removes the app and its local data. For an updated preinstalled app, Android can remove the updates after confirmation. For other preinstalled apps, ByteCleaner opens Android's App info.
+
+Storage history and app sizes
+ByteCleaner stores up to 180 daily readings of free and total storage. The app reads storage about every 24 hours, or about every twelve hours if the low-storage warning is enabled. With usage access, ByteCleaner reads storage totals for apps with a launcher icon and stores local comparison values. It does not open private app files.
 
 Optional features
-Back up before removing: If enabled, CleanerAI writes copies and a JSON manifest of original file names, types, sizes and SHA-256 checksums to the Android folder you select. With a cloud folder that cloud provider can receive and store the files under its own terms. Delete backups at the selected destination.
+Back up before removing: If enabled, ByteCleaner writes copies and a JSON manifest of original file names, types, sizes and SHA-256 checksums to the Android folder you select. With a cloud folder that cloud provider can receive and store the files under its own terms. Delete backups at the selected destination.
 
-Weekly reminder: If you turn it on, Android asks for the notification permission. After that, about once a week CleanerAI checks on your device how much storage is free and when the last scan took place, and may show a notification. No files are read and no data is sent. You can turn the reminder off at any time or revoke the permission in Android.
+Weekly reminder: If you turn it on, Android asks for the notification permission. After that, about once a week ByteCleaner checks on your device how much storage is free and when the last scan took place, and may show a notification. No files are read and no data is sent. You can turn the reminder off at any time or revoke the permission in Android.
+
+Low-storage warning: Off by default. If you turn it on, ByteCleaner compares free and total storage on your device and shows a notification when space runs low. No data is sent.
 
 Widget and statistics: The optional home-screen widget shows the free and total storage of your device and reads only these two numbers. The statistics are calculated from the local history.
 
-Local storage
-The app stores protection rules, settings, the last 500 confirmed operations and a limited analysis cache in private app storage. The history contains time, operation type, file count and total size. For the optional reminder, the app also remembers the time of the last scan and the amount of possible savings found then and, if enabled, your choice of backup folder. The analysis cache contains file identifiers, metadata, checksums and image features, but no image copies. It can be rebuilt with “Scan without cache”. Android may also remove the cache.
+Background scan and media copies
+If you leave the app during a storage scan, the scan continues as a foreground service and shows its progress in a notification. Results appear while the scan is still running. JPEG photos can be exported as smaller copies. Capture dates, location metadata and camera make and model are retained when Android makes them available. Photo and video copies are created locally by a visible foreground service. Originals stay. When you share an exported copy, the app you choose gets read access to that copy.
 
-You can delete the history in the app. “Clear storage” in Android removes settings, rules and local app data. Uninstalling the app removes this data as well. Exported photos and videos in the shared media folder and your original files remain. Files in the Android trash follow Android’s retention period.
+Local storage
+The app stores protection rules, settings, swipe decisions of review sessions, preferred folders, identifiers of reviewed findings, the last 500 confirmed operations and a limited analysis cache in private app storage. The history contains time, operation type, file count and total size. For the optional reminder, the app also remembers the time of the last scan and the amount of possible savings found then and, if enabled, your choice of backup folder. The analysis cache contains file identifiers, metadata, checksums and image features, but no image copies. It can be rebuilt with “Scan without cache”. Android may also remove the cache. Swipe decisions never delete anything by themselves; files are only changed after you confirm. App data is excluded from Android cloud backup and device transfer.
+
+You can delete the history in the app. “Clear storage” in Android removes settings, rules, swipe decisions, history and the analysis cache. Uninstalling the app removes this data as well. Exported photos and videos in the shared media folder, backup copies in your chosen folder and your original files remain. On Android 11 and later, files you move to the Android trash follow Android's retention period; on older versions, files are deleted directly after your confirmation.
 
 Advertising (Google AdMob)
-CleanerAI shows ads from Google AdMob: a banner on the overview, the tools area, the statistics and the history, and an occasional full-screen ad after a completed cleanup. No ads appear on screens where you select or remove files or grant permissions. To load and show ads the app connects to the internet; it holds the INTERNET and ACCESS_NETWORK_STATE permissions for this. Depending on your choice, Google may process data such as the advertising ID, IP address, and device and usage information, an approximate region derived from the IP address, and crash and diagnostic data to serve ads, prevent fraud and measure performance. Google is responsible for that processing under https://policies.google.com/privacy. The advertising SDK does not receive your files, file names, analysis values or history.
+ByteCleaner shows ads from Google AdMob: an adaptive banner on the overview and on the activity screen with history and statistics, and an occasional full-screen ad after a completed cleanup. No ads appear on screens where you select or remove files or apps, swipe through photos, export copies or grant permissions. To load and show ads the app connects to the internet. Depending on your choice, Google may process the advertising ID, the IP address and an approximate location derived from it, device information, diagnostic data such as crash and performance data, and your interactions with ads, to serve ads, prevent fraud and measure performance. Google is responsible for that processing under https://policies.google.com/privacy. The advertising SDK does not receive your files, file names, app list, analysis values or history. You can reset or delete the advertising ID in Android settings.
 
-Consent: Google UMP may contact Google to check consent status before you make a choice. Whether ad requests can be made and which ad types are allowed depends on the region, your choices and the signals returned by Google. You can change or withdraw available ad privacy choices for the future in Settings. Where consent is required, Art. 6(1)(a) GDPR applies, as does Section 25(1) TDDDG for consent-based device access in Germany.
+Consent: Google UMP may contact Google to check consent status before you make a choice. Whether ad requests can be made and which ad types are allowed depends on the region, your choices and the signals returned by Google. You can change or withdraw available ad privacy choices for the future under Privacy options in Settings. Where consent is required, Art. 6(1)(a) GDPR applies, as does Section 25(1) TDDDG for consent-based device access in Germany.
 
-No analytics services
-CleanerAI has no account, in-app purchases, server or analytics or tracking SDK of its own. Media data stays on your device unless you choose a destination for it. If you submit an optional Play review, Google Play receives the rating and any comment.
+No account and no analytics
+ByteCleaner has no account, in-app purchases, server or analytics or tracking SDK of its own. Files never leave your device unless you choose a destination for them, such as a backup folder or an app you share a copy with. If you submit an optional Play review, Google Play receives the rating and any comment.
+
+Deleting data
+Because there is no account and the developer receives no app data, there is no data to delete on the developer's side. To remove everything ByteCleaner stored, use “Clear storage” in Android or uninstall the app. Data processed by Google for advertising is subject to Google's controls, for example the advertising ID settings in Android.
 
 Email and website
 If you send an email, the developer receives your email address and the content of your message. This information is used to handle your request and is deleted afterwards, unless statutory retention obligations apply. The legal basis is handling your request (Art. 6(1)(b) GDPR) or the legitimate interest in technical support (Art. 6(1)(f) GDPR). The contact address uses Gmail. GitHub Pages processes connection data such as IP addresses to serve and protect this site under Art. 6(1)(f) GDPR.
@@ -44,10 +74,4 @@ Your rights
 To the extent the developer processes personal data about you, you can request access, rectification, erasure, restriction of processing or data portability, and object to processing based on legitimate interests. You can also lodge a complaint with a data protection supervisory authority. For requests, use the contact address above.
 
 Google Play and Android
-Google Play, Android and, where applicable, your device manufacturer process data under their own privacy policies. This statement describes processing by CleanerAI.
-
-Storage history and app sizes
-CleanerAI stores up to 180 daily readings of free and total storage. The app reads storage about every 24 hours, or about every twelve hours if the warning is enabled. Low-storage warnings are optional and off. Only on request does the app open Android usage access settings. With that access, CleanerAI reads storage totals for apps with a launcher icon and stores local comparison values. It does not open private app files.
-
-Media copies and review sessions
-JPEG photos can be exported as smaller copies. Capture dates, location metadata and camera make and model are retained when Android makes them available. Photo and video copies are created locally by a visible foreground service. Originals stay. Swipe decisions from one review session are stored locally; they never trigger deletion.</main>
+Google Play, Android and, where applicable, your device manufacturer process data under their own privacy policies. This statement describes processing by ByteCleaner.</main>

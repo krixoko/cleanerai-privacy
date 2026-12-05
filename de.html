@@ -1,5 +1,5 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CleanerAI – Datenschutz</title><style>body{max-width:760px;margin:48px auto;padding:0 24px;background:#f7f7f2;color:#182c25;font:18px/1.65 system-ui}main{white-space:pre-wrap}nav{margin-bottom:24px}a{color:#176b52}</style><nav><a href="index.html">English</a></nav><main>Datenschutzerklärung für CleanerAI
-Stand: 28. November 2026
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ByteCleaner – Datenschutz</title><style>body{max-width:760px;margin:48px auto;padding:0 24px;background:#f7f7f2;color:#182c25;font:18px/1.65 system-ui}main{white-space:pre-wrap}nav{margin-bottom:24px}a{color:#176b52}</style><nav><a href="index.html">English</a></nav><main>Datenschutzerklärung für ByteCleaner
+Stand: 5. Dezember 2026
 
 Verantwortlich und Kontakt
 Alex Ovcinnikov
@@ -9,33 +9,63 @@ Ludwig-Erhard-Straße 18
 Deutschland
 kroxoko@gmail.com
 
+Kurz gesagt
+ByteCleaner hat kein Benutzerkonto, keine Analyse-Dienste und keine eigenen Server. Fotos, Videos, Dateien, die App-Liste und deine Entscheidungen werden auf deinem Gerät verarbeitet und nicht in eine Cloud hochgeladen. Für Werbung nutzt die App Google AdMob zusammen mit Googles User Messaging Platform (UMP) für die Einwilligung. Google kann dabei die unter „Werbung“ beschriebenen Daten verarbeiten.
+
 Verarbeitung auf deinem Gerät
-CleanerAI prüft Fotos, Videos und Ordner, für die du Zugriff erteilst. Die App liest Dateinamen, Größe, Änderungsdatum, Auflösung und bei Videos die Dauer. Für den Vergleich berechnet sie Prüfsummen und Bildmerkmale. Diese Verarbeitung findet auf deinem Gerät statt. Kopien an deine gewählten Ziele werden weiter unten erklärt. Google-Dienste nutzt die App für Werbung, Einwilligungsverwaltung und die optionale Play-Bewertung.
+ByteCleaner prüft Fotos, Videos und Ordner, für die du Zugriff erteilst. Die App liest Dateinamen, Größe, Änderungsdatum, Auflösung und bei Videos die Dauer. Für den Vergleich berechnet sie Prüfsummen und Bildmerkmale. Diese Verarbeitung findet auf deinem Gerät statt. Dateien, Dateinamen und Analyseergebnisse werden weder an den Entwickler noch an Google gesendet. Kopien an deine gewählten Ziele werden weiter unten erklärt. Google-Dienste nutzt die App nur für Werbung, Einwilligungsverwaltung und die optionale Play-Bewertung.
 
 Zwecke und Auswahl
-Die Daten dienen der Suche nach gleichen oder ähnlichen Dateien, der Anzeige des Speichers und der Erstellung kleinerer Videokopien. Du wählst Dateien vor einer Änderung selbst aus. Die Berechtigungen kannst du in Android einschränken oder entziehen. Ohne Zugriff sind die betreffenden Funktionen eingeschränkt.
+Die Daten dienen der Suche nach gleichen oder ähnlichen Dateien, der Anzeige des Speichers, der Liste installierter Apps und der Erstellung kleinerer Foto- und Videokopien. Du wählst Dateien und Apps vor einer Änderung selbst aus. Die Berechtigungen kannst du in Android einschränken oder entziehen. Ohne Zugriff sind die betreffenden Funktionen eingeschränkt.
 
-Für eine einzelne Videokopie kannst du die Android-Systemauswahl ohne Freigabe der gesamten Bibliothek nutzen. Dieses Video wird nur während der laufenden App-Sitzung verwendet und nicht in Löschvorschläge aufgenommen. Bei einer Cloud-Auswahl kann der von dir gewählte Anbieter das Video für Android herunterladen. Die Verarbeitung durch diesen Anbieter richtet sich nach dessen Datenschutzbestimmungen.
+Für eine einzelne Videokopie kannst du die Android-Systemauswahl nutzen oder ein Video oder JPEG-Foto aus einer anderen App an ByteCleaner teilen, ohne die gesamte Bibliothek freizugeben. Diese Datei wird nur während der laufenden App-Sitzung verwendet und nicht in Löschvorschläge aufgenommen. Bei einer Cloud-Auswahl kann der von dir gewählte Anbieter das Video für Android herunterladen. Die Verarbeitung durch diesen Anbieter richtet sich nach dessen Datenschutzbestimmungen.
+
+Berechtigungen
+Fotos und Videos: ByteCleaner liest Bilder und Videos (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO). Ab Android 14 kannst du nur ausgewählte Fotos und Videos freigeben (READ_MEDIA_VISUAL_USER_SELECTED). Bis Android 12 nutzt die App stattdessen die Speicherberechtigung.
+
+Benachrichtigungen (POST_NOTIFICATIONS): für die optionale Erinnerung, die optionale Warnung bei wenig Speicher und den Fortschritt einer laufenden Prüfung oder eines Exports.
+
+Vordergrunddienst (FOREGROUND_SERVICE, Datensynchronisierung und Medienverarbeitung, WAKE_LOCK): Eine Speicherprüfung läuft im Hintergrund als Vordergrunddienst mit sichtbarer Fortschrittsbenachrichtigung weiter. Foto- und Videokopien werden auf dieselbe Weise erstellt.
+
+Nutzungszugriff (PACKAGE_USAGE_STATS), optional: nur wenn du ihn in den Android-Einstellungen erteilst. Damit zeigt die App App-Größen, Cache-Größen und die letzte Nutzung einer App an. Diese Werte bleiben auf deinem Gerät.
+
+Deinstallationsanfragen (REQUEST_DELETE_PACKAGES): Damit kann ByteCleaner Android bitten, die von dir ausgewählten Apps zu deinstallieren. Android zeigt für jede Deinstallation eine eigene Bestätigung; ohne sie wird nichts entfernt.
+
+Internet und Netzwerkstatus (INTERNET, ACCESS_NETWORK_STATE): nur zum Laden von Werbung und des Einwilligungsformulars.
+
+App-Liste und Deinstallation
+Die App-Liste enthält selbst installierte Apps und vorinstallierte System-Apps mit Startsymbol. ByteCleaner liest ihre Namen, Paketnamen, Installations- und Aktualisierungsdaten und, wenn du den Nutzungszugriff erteilst, Speicher- und Cache-Größe sowie die letzte Nutzung. Fehlende Nutzungsdaten werden als unbekannt gekennzeichnet. Die Liste wird nur auf deinem Gerät verarbeitet und nirgendwohin gesendet. Bei einer selbst installierten App fragt Android nach, bevor die App und ihre lokalen Daten entfernt werden. Bei einer aktualisierten vorinstallierten App kann Android nach Bestätigung die Updates entfernen. Für andere vorinstallierte Apps öffnet ByteCleaner die Android-App-Info.
+
+Speicherverlauf und App-Größen
+ByteCleaner speichert bis zu 180 Tageswerte des freien und gesamten Speichers. Normalerweise wird etwa alle 24 Stunden gemessen, bei aktivierter Warnung bei wenig Speicher etwa alle zwölf Stunden. Mit dem Nutzungszugriff liest ByteCleaner die Speichergrößen von Apps mit Startsymbol und speichert lokale Vergleichswerte. Private App-Dateien werden nicht geöffnet.
 
 Optionale Funktionen
-Sicherung vor dem Entfernen: Wenn du sie einschaltest, schreibt CleanerAI Kopien und ein JSON-Verzeichnis mit Originalnamen, Dateitypen, Größen und SHA-256-Prüfsummen in deinen gewählten Android-Ordner. Bei einem Cloud-Ordner kann der Anbieter diese Dateien erhalten und nach seinen Regeln speichern. Du kannst die Dateien am Ziel löschen.
+Sicherung vor dem Entfernen: Wenn du sie einschaltest, schreibt ByteCleaner Kopien und ein JSON-Verzeichnis mit Originalnamen, Dateitypen, Größen und SHA-256-Prüfsummen in deinen gewählten Android-Ordner. Bei einem Cloud-Ordner kann der Anbieter diese Dateien erhalten und nach seinen Regeln speichern. Du kannst die Dateien am Ziel löschen.
 
-Wöchentliche Erinnerung: Wenn du sie einschaltest, fragt Android nach der Berechtigung für Benachrichtigungen. Danach prüft CleanerAI etwa ein Mal pro Woche auf deinem Gerät, wie viel Speicher frei ist und wann zuletzt geprüft wurde, und zeigt gegebenenfalls eine Benachrichtigung. Dabei werden keine Dateien gelesen und keine Daten gesendet. Du kannst die Erinnerung jederzeit ausschalten oder die Berechtigung in Android entziehen.
+Wöchentliche Erinnerung: Wenn du sie einschaltest, fragt Android nach der Berechtigung für Benachrichtigungen. Danach prüft ByteCleaner etwa ein Mal pro Woche auf deinem Gerät, wie viel Speicher frei ist und wann zuletzt geprüft wurde, und zeigt gegebenenfalls eine Benachrichtigung. Dabei werden keine Dateien gelesen und keine Daten gesendet. Du kannst die Erinnerung jederzeit ausschalten oder die Berechtigung in Android entziehen.
+
+Warnung bei wenig Speicher: Standardmäßig aus. Wenn du sie einschaltest, vergleicht ByteCleaner auf deinem Gerät freien und gesamten Speicher und zeigt eine Benachrichtigung, wenn der Platz knapp wird. Dabei werden keine Daten gesendet.
 
 Widget und Statistik: Das optionale Homescreen-Widget zeigt den freien und gesamten Speicher deines Geräts und liest dafür nur diese beiden Zahlen. Die Statistik wird aus dem lokalen Verlauf berechnet.
 
-Lokale Speicherung
-Die App speichert Schutzregeln, Einstellungen, die letzten 500 bestätigten Vorgänge und einen begrenzten Analyse-Zwischenspeicher im privaten App-Speicher. Der Verlauf enthält Zeit, Vorgangsart, Dateianzahl und Gesamtgröße. Für die optionale Erinnerung merkt sich die App außerdem den Zeitpunkt der letzten Prüfung und die dabei gefundene Menge möglicher Einsparungen sowie, falls aktiviert, die Wahl des Sicherungsordners. Der Analyse-Zwischenspeicher enthält Datei-Kennungen, Metadaten, Prüfsummen und Bildmerkmale, keine Bildkopien. Er kann über „Ohne Zwischenspeicher prüfen“ neu aufgebaut werden. Android kann den Cache ebenfalls entfernen.
+Prüfung im Hintergrund und Medienkopien
+Wenn du die App während einer Speicherprüfung verlässt, läuft die Prüfung als Vordergrunddienst weiter und zeigt ihren Fortschritt in einer Benachrichtigung. Ergebnisse erscheinen bereits während der Prüfung. JPEG-Fotos können als kleinere Kopie exportiert werden. Aufnahmedatum, Ortsangaben sowie Kamerahersteller und -modell bleiben erhalten, soweit Android sie bereitstellt. Video- und Fotokopien werden lokal durch einen sichtbaren Vordergrunddienst erstellt. Originale bleiben erhalten. Wenn du eine exportierte Kopie teilst, erhält die von dir ausgewählte App Lesezugriff auf diese Kopie.
 
-Du kannst den Verlauf in der App löschen. „Speicherinhalt löschen“ in Android entfernt Einstellungen, Regeln und lokale App-Daten. Eine Deinstallation entfernt diese Daten ebenfalls. Exportierte Fotos und Videos im gemeinsamen Medienordner und deine Originaldateien bleiben dabei bestehen. Dateien im Android-Papierkorb folgen der Aufbewahrungsfrist von Android.
+Lokale Speicherung
+Die App speichert Schutzregeln, Einstellungen, Wischentscheidungen aus Prüfsitzungen, bevorzugte Ordner, Kennungen geprüfter Funde, die letzten 500 bestätigten Vorgänge und einen begrenzten Analyse-Zwischenspeicher im privaten App-Speicher. Der Verlauf enthält Zeit, Vorgangsart, Dateianzahl und Gesamtgröße. Für die optionale Erinnerung merkt sich die App außerdem den Zeitpunkt der letzten Prüfung und die dabei gefundene Menge möglicher Einsparungen sowie, falls aktiviert, die Wahl des Sicherungsordners. Der Analyse-Zwischenspeicher enthält Datei-Kennungen, Metadaten, Prüfsummen und Bildmerkmale, keine Bildkopien. Er kann über „Ohne Zwischenspeicher prüfen“ neu aufgebaut werden. Android kann den Cache ebenfalls entfernen. Wischentscheidungen löschen selbst nichts; Dateien werden erst nach deiner Bestätigung geändert. Die App-Daten sind von der Android-Cloud-Sicherung und der Geräteübertragung ausgenommen.
+
+Du kannst den Verlauf in der App löschen. „Speicherinhalt löschen“ in Android entfernt Einstellungen, Regeln, Wischentscheidungen, Verlauf und Analyse-Zwischenspeicher. Eine Deinstallation entfernt diese Daten ebenfalls. Exportierte Fotos und Videos im gemeinsamen Medienordner, Sicherungskopien in deinem gewählten Ordner und deine Originaldateien bleiben dabei bestehen. Ab Android 11 folgen Dateien, die du in den Android-Papierkorb verschiebst, der Aufbewahrungsfrist von Android; auf älteren Versionen werden Dateien nach deiner Bestätigung direkt gelöscht.
 
 Werbung (Google AdMob)
-CleanerAI zeigt Werbung des Google-Dienstes AdMob: ein Banner auf der Übersicht, im Bereich „Werkzeuge“, in der Statistik und im Verlauf sowie gelegentlich eine Vollbildanzeige nach einer abgeschlossenen Bereinigung. Auf Bildschirmen, auf denen du Dateien auswählst, entfernst oder Berechtigungen erteilst, erscheint keine Werbung. Zum Laden und Anzeigen der Werbung stellt die App eine Internetverbindung her; dafür besitzt sie die Berechtigungen INTERNET und ACCESS_NETWORK_STATE. Dabei kann Google je nach deiner Auswahl Daten wie Werbe-ID, IP-Adresse, Geräte- und Nutzungsinformationen, ungefähre Region aus der IP-Adresse, Absturz- und Diagnosedaten verarbeiten, um Werbung auszuliefern, Betrug zu verhindern und ihre Wirkung zu messen. Verantwortlich dafür ist Google nach https://policies.google.com/privacy. Das Anzeigen-SDK erhält keine Dateien, Dateinamen, Analysewerte oder den Verlauf.
+ByteCleaner zeigt Werbung des Google-Dienstes AdMob: ein adaptives Banner auf der Übersicht und auf der Aktivitätsseite mit Verlauf und Statistik sowie gelegentlich eine Vollbildanzeige nach einer abgeschlossenen Bereinigung. Auf Bildschirmen, auf denen du Dateien oder Apps auswählst oder entfernst, Fotos durchwischst, Kopien exportierst oder Berechtigungen erteilst, erscheint keine Werbung. Zum Laden und Anzeigen der Werbung stellt die App eine Internetverbindung her. Dabei kann Google je nach deiner Auswahl die Werbe-ID, die IP-Adresse und einen daraus abgeleiteten ungefähren Standort, Geräteinformationen, Diagnosedaten wie Absturz- und Leistungsdaten sowie deine Interaktionen mit Anzeigen verarbeiten, um Werbung auszuliefern, Betrug zu verhindern und ihre Wirkung zu messen. Verantwortlich dafür ist Google nach https://policies.google.com/privacy. Das Anzeigen-SDK erhält keine Dateien, Dateinamen, App-Liste, Analysewerte oder den Verlauf. Die Werbe-ID kannst du in den Android-Einstellungen zurücksetzen oder löschen.
 
-Einwilligung: Google UMP kann Google bereits zur Prüfung des Einwilligungsstatus kontaktieren, bevor du eine Auswahl triffst. Ob Anzeigen angefordert werden und welche Arten von Anzeigen zulässig sind, hängt von der Region, deiner Auswahl und den von Google gemeldeten Signalen ab. Verfügbare Werbe-Datenschutzoptionen kannst du in den Einstellungen für die Zukunft ändern oder widerrufen. Wo Einwilligung nötig ist, gelten Art. 6 Abs. 1 lit. a DSGVO und für den Gerätezugriff in Deutschland § 25 Abs. 1 TDDDG.
+Einwilligung: Google UMP kann Google bereits zur Prüfung des Einwilligungsstatus kontaktieren, bevor du eine Auswahl triffst. Ob Anzeigen angefordert werden und welche Arten von Anzeigen zulässig sind, hängt von der Region, deiner Auswahl und den von Google gemeldeten Signalen ab. Verfügbare Werbe-Datenschutzoptionen kannst du unter „Datenschutzoptionen“ in den Einstellungen für die Zukunft ändern oder widerrufen. Wo Einwilligung nötig ist, gelten Art. 6 Abs. 1 lit. a DSGVO und für den Gerätezugriff in Deutschland § 25 Abs. 1 TDDDG.
 
-Keine Analyse-Dienste
-CleanerAI hat kein Benutzerkonto, keine eigenen Analyse- oder Tracking-SDKs, keine In-App-Käufe und keine eigenen Server. Außer bei einer von dir gewählten Übergabe bleiben die Mediendaten auf dem Gerät. Für eine freiwillig abgesendete Bewertung erhält Google Play die Bewertung und einen etwaigen Kommentar.
+Kein Konto und keine Analyse-Dienste
+ByteCleaner hat kein Benutzerkonto, keine eigenen Analyse- oder Tracking-SDKs, keine In-App-Käufe und keine eigenen Server. Dateien verlassen dein Gerät nur, wenn du selbst ein Ziel wählst, etwa einen Sicherungsordner oder eine App, mit der du eine Kopie teilst. Für eine freiwillig abgesendete Bewertung erhält Google Play die Bewertung und einen etwaigen Kommentar.
+
+Löschen von Daten
+Da es kein Benutzerkonto gibt und der Entwickler keine App-Daten erhält, gibt es beim Entwickler keine Daten zu löschen. Um alles zu entfernen, was ByteCleaner gespeichert hat, nutze „Speicherinhalt löschen“ in Android oder deinstalliere die App. Für Daten, die Google für Werbung verarbeitet, gelten Googles Einstellungen, zum Beispiel die Werbe-ID-Einstellungen in Android.
 
 Kontakt per E-Mail und Website
 Wenn du eine E-Mail sendest, erhält der Entwickler deine E-Mail-Adresse und den Inhalt. Diese Angaben werden zur Bearbeitung deiner Anfrage verwendet und danach gelöscht, soweit keine gesetzlichen Aufbewahrungspflichten bestehen. Grundlage ist die Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b DSGVO) oder das berechtigte Interesse an technischem Support (Art. 6 Abs. 1 lit. f DSGVO). Die Kontaktadresse nutzt Gmail. GitHub Pages verarbeitet beim Aufruf Verbindungsdaten wie die IP-Adresse zur Bereitstellung und Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).
@@ -44,10 +74,4 @@ Deine Rechte
 Soweit der Entwickler personenbezogene Daten über dich verarbeitet, kannst du Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung oder Datenübertragbarkeit verlangen und einer Verarbeitung auf Grundlage berechtigter Interessen widersprechen. Du kannst dich außerdem bei einer Datenschutzaufsichtsbehörde beschweren. Für Anfragen nutze die oben genannte Kontaktadresse.
 
 Google Play und Android
-Google Play, Android und gegebenenfalls dein Gerätehersteller verarbeiten Daten nach ihren eigenen Datenschutzbestimmungen. Diese Erklärung beschreibt die Verarbeitung durch CleanerAI.
-
-Speicherverlauf und App-Größen
-CleanerAI speichert bis zu 180 Tageswerte des freien und gesamten Speichers. Normalerweise wird etwa alle 24 Stunden gemessen, bei aktivierter Warnung etwa alle zwölf Stunden. Eine Warnung bei wenig Speicher ist optional und aus. Erst auf Wunsch öffnet die App den Android-Nutzungszugriff. Mit diesem Zugriff liest CleanerAI die Speichergrößen von Apps mit Startsymbol und speichert lokale Vergleichswerte. Private App-Dateien werden nicht geöffnet.
-
-Medienkopien und Prüfsitzungen
-JPEG-Fotos können als kleinere Kopie exportiert werden. Aufnahmedatum, Ortsangaben sowie Kamerahersteller und -modell bleiben erhalten, soweit Android sie bereitstellt. Video- und Fotokopien werden lokal durch einen sichtbaren Vordergrunddienst erstellt. Originale bleiben erhalten. Wischentscheidungen einer Prüfsitzung werden lokal gespeichert; sie lösen keine Löschung aus.</main>
+Google Play, Android und gegebenenfalls dein Gerätehersteller verarbeiten Daten nach ihren eigenen Datenschutzbestimmungen. Diese Erklärung beschreibt die Verarbeitung durch ByteCleaner.</main>
